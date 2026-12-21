@@ -1,2 +1,3 @@
 # QueryToInsights
-add new git repository
+add new git repository in my local
+
